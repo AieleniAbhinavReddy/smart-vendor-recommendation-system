@@ -1,0 +1,64 @@
+item_name,vendor_name,compliance_rate,avg_price,delivery_days,itc_mismatch_ratio,reliability_score,final_score,reason
+Rice,Sri Lakshmi Agro Traders,0.96,1220,2,0.01,94,93,Excellent GST compliance and fast dispatch
+Rice,Annapurna Wholesale Mart,0.91,1180,3,0.02,88,87,Competitive pricing with stable compliance
+Rice,Krishna Food Distributors,0.87,1140,5,0.04,82,80,Lower pricing but moderate filing delays
+Sugar,Sri Lakshmi Agro Traders,0.95,2120,2,0.01,92,91,Highly reliable filings and quick delivery
+Sugar,Annapurna Wholesale Mart,0.90,2050,3,0.02,87,86,Balanced pricing and compliance
+Sugar,Raghavendra Bulk Supplies,0.84,1980,5,0.05,78,76,Lower cost but higher mismatch ratio
+Wheat Flour,Krishna Food Distributors,0.93,1420,3,0.02,89,88,Consistent vendor with strong compliance
+Wheat Flour,Sri Lakshmi Agro Traders,0.97,1500,2,0.01,95,94,Top compliance score and fastest supply
+Wheat Flour,Annapurna Wholesale Mart,0.88,1390,4,0.03,84,82,Affordable option with minor delays
+Cooking Oil,Golden Harvest Oils,0.95,1760,2,0.01,93,92,Specialized supplier with strong compliance
+Cooking Oil,Krishna Food Distributors,0.90,1700,3,0.02,87,86,Balanced vendor with reliable dispatch
+Cooking Oil,Raghavendra Bulk Supplies,0.85,1650,5,0.04,79,77,Lower price but delayed shipments
+Toor Dal,Annapurna Wholesale Mart,0.92,2350,3,0.02,88,87,Stable pricing and good compliance history
+Toor Dal,Sri Lakshmi Agro Traders,0.95,2420,2,0.01,93,92,High compliance and consistent filing
+Toor Dal,Krishna Food Distributors,0.86,2200,5,0.05,80,78,Cheaper option with moderate risk
+Milk Powder,Fresh Dairy Supplies Pvt Ltd,0.96,3320,2,0.01,95,94,Excellent GST filing track record
+Milk Powder,Annapurna Wholesale Mart,0.89,3180,4,0.03,84,83,Cost-effective supplier
+Milk Powder,Raghavendra Bulk Supplies,0.85,3100,5,0.05,79,77,Lower price but filing delays observed
+Cement,Shakti Building Materials,0.94,405,2,0.01,92,91,Premium construction supplier
+Cement,BuildRight Infrastructure Supply,0.91,395,3,0.02,88,87,Competitive pricing and steady compliance
+Cement,Raghavendra Bulk Supplies,0.83,380,6,0.05,76,74,Budget option with higher delay risk
+Steel Rod,BuildRight Infrastructure Supply,0.95,55200,3,0.01,93,92,Strong compliance and consistent supply
+Steel Rod,Metro Steel Traders,0.90,54000,4,0.03,85,84,Affordable and reliable
+Steel Rod,Raghavendra Bulk Supplies,0.82,52500,6,0.05,75,73,Lowest price but lower reliability
+Laptop,TechNova Enterprises,0.98,52500,2,0.01,97,96,Excellent compliance and trusted IT vendor
+Laptop,DigitalEdge Solutions,0.92,51000,3,0.02,89,88,Competitive pricing and good compliance
+Laptop,UrbanTech Distributors,0.86,50000,5,0.04,81,79,Lower cost with moderate mismatch risk
+Printer,TechNova Enterprises,0.97,15200,2,0.01,96,95,High compliance and fast logistics
+Printer,DigitalEdge Solutions,0.91,14850,3,0.02,87,86,Balanced supplier
+Printer,UrbanTech Distributors,0.85,14000,5,0.05,78,76,Lower pricing but delay concerns
+Mobile Phone,DigitalEdge Solutions,0.93,28200,3,0.02,90,89,Strong reliability score
+Mobile Phone,TechNova Enterprises,0.98,29200,2,0.01,97,96,Best compliance and fast shipping
+Mobile Phone,UrbanTech Distributors,0.87,27000,5,0.04,82,80,Budget supplier with risk factor
+Office Chair,Prime Interiors & Furnishings,0.94,4800,2,0.01,92,91,Premium office furniture supplier
+Office Chair,Workspace Solutions India,0.91,4550,3,0.02,88,87,Affordable and reliable
+Office Chair,UrbanSupply Mart,0.84,4300,5,0.05,78,76,Lower price but higher filing delay
+LED Tube Light,ElectroPower India,0.96,310,2,0.01,94,93,Specialized electrical distributor
+LED Tube Light,GreenVolt Supplies,0.90,290,3,0.02,86,85,Stable vendor with fair pricing
+LED Tube Light,UrbanSupply Mart,0.85,280,5,0.04,79,77,Budget electrical supplier
+Water Bottle,AquaPure Distributors,0.93,15,2,0.01,90,89,Consistent supplier with good compliance
+Water Bottle,FreshMart Retail Supply,0.89,12,4,0.03,83,82,Cost-effective option
+Water Bottle,UrbanSupply Mart,0.82,10,6,0.05,75,73,Lowest price but higher mismatch
+Notebook,Scholars Stationery Pvt Ltd,0.96,65,2,0.01,94,93,Trusted stationery wholesaler
+Notebook,OfficeKart Distributors,0.91,60,3,0.02,88,87,Balanced price and compliance
+Notebook,UrbanSupply Mart,0.85,55,5,0.04,80,78,Budget supplier
+Detergent,FreshMart Retail Supply,0.94,470,3,0.02,90,89,Consistent supply and stable filings
+Detergent,Sri Lakshmi Agro Traders,0.96,490,2,0.01,94,93,Premium supplier with excellent compliance
+Detergent,Raghavendra Bulk Supplies,0.83,430,6,0.05,77,75,Lower price but compliance risk
+Tea Powder,NatureLeaf Traders,0.95,520,2,0.01,93,92,Strong compliance and quality supplier
+Tea Powder,Annapurna Wholesale Mart,0.90,500,3,0.02,87,86,Balanced pricing
+Tea Powder,Krishna Food Distributors,0.86,480,5,0.04,81,79,Lower price moderate delay
+Coffee Powder,NatureLeaf Traders,0.96,650,2,0.01,94,93,Premium beverage supplier
+Coffee Powder,FreshMart Retail Supply,0.89,620,3,0.02,85,84,Affordable and stable
+Coffee Powder,Raghavendra Bulk Supplies,0.84,590,6,0.05,78,76,Lower cost higher mismatch
+Paint,ColorCraft Distributors,0.95,2100,2,0.01,93,92,Specialized paint supplier
+Paint,BuildRight Infrastructure Supply,0.91,2050,3,0.02,88,87,Competitive and compliant
+Paint,UrbanSupply Mart,0.83,1980,6,0.05,76,74,Budget supplier with delay risk
+Ceiling Fan,ElectroPower India,0.97,2800,2,0.01,95,94,Highly reliable electrical distributor
+Ceiling Fan,GreenVolt Supplies,0.90,2600,3,0.02,87,86,Balanced vendor
+Ceiling Fan,UrbanSupply Mart,0.84,2400,5,0.04,79,77,Budget electrical option
+Air Conditioner,TechNova Enterprises,0.98,42000,2,0.01,97,96,Top compliance and fast delivery
+Air Conditioner,DigitalEdge Solutions,0.92,40000,3,0.02,89,88,Competitive pricing
+Air Conditioner,UrbanTech Distributors,0.86,38500,5,0.04,82,80,Lower price moderate delay
